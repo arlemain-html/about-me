@@ -1,2 +1,1 @@
-# about-me
-it's a repo about me
+I am a dedicated Web3 learner who is passionate about blockchain technology, decentralized applications, and the future of the internet. I enjoy exploring new protocols, experimenting with tools in the ecosystem, and continuously building my skills to contribute to innovative Web3 projects.
